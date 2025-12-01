@@ -99,3 +99,47 @@ Use the slash command:
 ```
 
 The bot will respond with the PR link when done.
+
+## Contributing
+
+We welcome contributions to this project! Please follow these guidelines:
+
+### Getting Started
+
+1. Fork the repository
+2. Clone your fork: `git clone https://github.com/your-username/project-name.git`
+3. Create a new branch: `git checkout -b feature/your-feature-name`
+4. Install dependencies: `pnpm install`
+5. Make your changes
+
+### Development
+
+1. Start the development server: `vercel dev`
+2. Make your changes and test them thoroughly
+3. Follow the existing code style and conventions
+4. Add tests for new functionality where appropriate
+
+### Submitting Changes
+
+1. Commit your changes: `git commit -m "Description of your changes"`
+2. Push to your branch: `git push origin feature/your-feature-name`
+3. Open a Pull Request with:
+   - Clear description of the changes
+   - Any relevant issue numbers
+   - Screenshots or examples if applicable
+
+### Code Style
+
+- Use TypeScript for new code
+- Follow existing formatting conventions
+- Run `pnpm lint` before submitting (if available)
+- Ensure all tests pass
+
+### Reporting Issues
+
+- Use the GitHub issue tracker
+- Include detailed reproduction steps
+- Provide environment information (Node.js version, etc.)
+- Include error messages and logs when applicable
+
+Thank you for contributing!
