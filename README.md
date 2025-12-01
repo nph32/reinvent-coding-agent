@@ -99,3 +99,49 @@ Use the slash command:
 ```
 
 The bot will respond with the PR link when done.
+
+## Contributing
+
+We welcome contributions to the AI SDK Coding Agent! Here's how you can help:
+
+### Getting Started
+
+1. Fork the repository
+2. Clone your fork: `git clone https://github.com/your-username/reinvent-agents-workshop-starter.git`
+3. Create a new branch: `git checkout -b feature/your-feature-name`
+4. Install dependencies: `pnpm install`
+5. Follow the setup instructions above to configure your environment
+
+### Development
+
+1. Make your changes
+2. Test your changes locally with `vercel dev`
+3. Ensure your code follows the existing style and conventions
+4. Add tests if applicable
+
+### Submitting Changes
+
+1. Commit your changes: `git commit -m "Description of your changes"`
+2. Push to your fork: `git push origin feature/your-feature-name`
+3. Open a pull request with a clear description of your changes
+
+### Guidelines
+
+- Write clear, descriptive commit messages
+- Keep pull requests focused and atomic
+- Update documentation as needed
+- Follow existing code style and patterns
+- Test your changes thoroughly
+
+### Reporting Issues
+
+If you find a bug or have a feature request, please open an issue on GitHub with:
+
+- A clear description of the problem or suggestion
+- Steps to reproduce (for bugs)
+- Expected vs actual behavior
+- Your environment details (OS, Node version, etc.)
+
+### Code of Conduct
+
+Please be respectful and constructive in all interactions. We're here to build something great together!
